@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".github/workflows/build-and-publish.yml" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="Core.Test/Core.Test.csproj" />
+    <Project Path="Specifications/Specifications.csproj" />
+    <Project Path="Test.Shared/Test.Shared.csproj" />
+    <Project Path="Web.Client.Test/Web.Client.Test.csproj" />
+  </Folder>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Web.Client/Web.Client.csproj" />
+</Solution>
